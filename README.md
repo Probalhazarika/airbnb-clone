@@ -47,7 +47,7 @@ Listing View:
 
 Clone the fullstack project using the following command:
 ```bash
-git clone https://github.com/B4JD1K/Airbnb-clone
+git clone https://github.com/Probalhazarika/airbnb-clone
 ```
 
 The project structure will include:
@@ -119,12 +119,3 @@ Airbnb-clone/
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License**. See the [LICENSE](https://opensource.org/license/mit) for details.
-
----
-
-## 🙌 Acknowledgements
-
-- Special thanks to the [@C0de-cake](https://github.com/@C0de-cake) - creator of [the tutorial](https://youtu.be/XriUV06Hkow).
